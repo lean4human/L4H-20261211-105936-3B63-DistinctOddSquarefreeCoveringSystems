@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-105936-3B63-DistinctOddSquarefreeCoveringSystems",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Does there exist a finite family of residue classes with pairwise distinct odd squarefree moduli greater than one that covers every integer? The answer is negative. For every finite set $D\\subseteq\\mathbb{N}$ of such moduli and every choice of integer representatives $a_d$ indexed by $d\\in D$, there exists an integer $z$ such that\n\n$$d\\nmid(z-a_d)\\qquad\\text{for every }d\\in D.$$",
+          "title": "Distinct odd squarefree covering systems",
+          "value": "Even a finite family with unrestricted residue choices cannot cover the integers if its moduli are distinct odd squarefree integers greater than one."
+        },
+        "zh": {
+          "statement": "是否存在一个由有限个剩余类组成的覆盖系，其模数两两不同、全为大于一的奇平方自由整数，且覆盖整个整数集？答案是否定的。对任意由这类模数组成的有限集合 $D\\subseteq\\mathbb{N}$，以及任意为每个 $d\\in D$ 选取的整数代表元 $a_d$，都存在整数 $z$，使得\n\n$$d\\nmid(z-a_d)\\qquad\\text{对每个 }d\\in D\\text{ 都成立。}$$",
+          "title": "互异奇平方自由模数覆盖系",
+          "value": "即使任意选取剩余类代表元，模数两两不同且全为大于一的奇平方自由整数的有限剩余类族也无法覆盖全部整数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős",
+          "John Selfridge"
+        ],
+        "locator": "T. F. Bloom, Erdős Problem Seven, supplementary note, opening paragraph, second and third sentences.",
+        "path": "README.md",
+        "prior_credit": "The supplementary note attributes the restricted question to Paul Erdős and John Selfridge and credits Balister, Bollobás, Morris, Sahasrabudhe, and Tiba with the negative answer.",
+        "revision": "b12f6dd1d30cac4d459943d4a51c7490a4969d96",
+        "sha256": "1226adcbde3bd139a4b3e4c25683e8828b8ff3e53e49a18a067bac4054352cc3"
+      },
+      "state": "preparing",
+      "target_digest": "57608c00020e4635334a2c675814f8dd2595d281d885b93f203687abc17bfd9b"
+    }
+  }
 }
