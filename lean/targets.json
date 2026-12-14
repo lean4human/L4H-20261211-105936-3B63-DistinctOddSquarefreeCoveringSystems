@@ -11,7 +11,7 @@
   "schema": "mathesis.paper-targets.v1",
   "targets": {
     "proposition": {
-      "kind": "written-result",
+      "kind": "open-question",
       "reading": {
         "en": {
           "statement": "Does there exist a finite family of residue classes with pairwise distinct odd squarefree moduli greater than one that covers every integer? The answer is negative. For every finite set $D\\subseteq\\mathbb{N}$ of such moduli and every choice of integer representatives $a_d$ indexed by $d\\in D$, there exists an integer $z$ such that\n\n$$d\\nmid(z-a_d)\\qquad\\text{for every }d\\in D.$$",
@@ -29,11 +29,11 @@
           "Paul Erdős",
           "John Selfridge"
         ],
-        "locator": "T. F. Bloom, Erdős Problem Seven, supplementary note, opening paragraph, second and third sentences.",
+        "locator": "T. F. Bloom, Erdős Problem Seven, supplementary note, opening paragraph. The first sentence gives the attribution and the second records the question about odd squarefree moduli.",
         "path": "README.md",
-        "prior_credit": "The supplementary note attributes the restricted question to Paul Erdős and John Selfridge and credits Balister, Bollobás, Morris, Sahasrabudhe, and Tiba with the negative answer.",
-        "revision": "b12f6dd1d30cac4d459943d4a51c7490a4969d96",
-        "sha256": "1226adcbde3bd139a4b3e4c25683e8828b8ff3e53e49a18a067bac4054352cc3"
+        "prior_credit": "The note attributes the question about odd squarefree moduli to Paul Erdős and John Selfridge. In the following sentence, Bloom credits Balister, Bollobás, Morris, Sahasrabudhe, and Tiba with the later proof of the negative answer.",
+        "revision": "8c8af30ccb12a623576d1bab40bd1e538ceb6277",
+        "sha256": "4065b084050b983117e3ea088cc6cdde18f7c5f865549935d945c288f0898ec8"
       },
       "state": "preparing",
       "target_digest": "57608c00020e4635334a2c675814f8dd2595d281d885b93f203687abc17bfd9b"
